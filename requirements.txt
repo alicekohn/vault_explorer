@@ -1,0 +1,9 @@
+requests
+pandas
+python-dotenv
+snowflake-connector-python[pandas]
+ipython
+streamlit
+plotly
+jupyterlab
+ipywidgets
